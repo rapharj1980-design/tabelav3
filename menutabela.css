@@ -1,0 +1,114 @@
+/* Configurações Gerais */
+:root {
+    --primary: #007AFF; /* Azul vibrante para destaque */
+    --bg: #121212; /* Fundo escuro */
+    --text: #e0e0e0; /* Texto claro */
+    --card: #1e1e1e; /* Cards mais claros que o fundo */
+    --border: #333;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    line-height: 1.6;
+}
+
+/* Header Estilizado */
+header {
+    background: #000;
+    color: white;
+    padding: 40px 20px;
+    text-align: center;
+    border-bottom: 4px solid var(--primary);
+}
+
+header h1 {
+    font-size: 3rem;
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+header h4 {
+    color: var(--primary);
+    margin: 5px 0;
+}
+
+/* Navegação em Grid (Menu) */
+nav ol {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    list-style: none;
+    padding: 20px;
+    background: var(--card);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    margin: 0;
+}
+
+nav li a, nav li.link {
+    text-decoration: none;
+    color: var(--text);
+    padding: 10px 20px;
+    font-weight: 600;
+    transition: color 0.3s, transform 0.3s;
+    display: block;
+    cursor: pointer;
+}
+
+nav li a:hover, nav li.link:hover {
+    color: var(--primary);
+    transform: translateY(-2px);
+}
+
+/* Cards de Produtos/Seções */
+main {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+section {
+    background: var(--card);
+    border-radius: 18px;
+    padding: 30px;
+    margin-bottom: 30px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+    transition: transform 0.3s ease, border-color 0.3s;
+    border: 1px solid var(--border);
+}
+
+section:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0,0,0,0.4);
+}
+
+section h2 {
+    color: var(--primary);
+    margin-top: 0;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* Rodapé */
+footer {
+    text-align: center;
+    padding: 40px;
+    background: #000;
+    color: #86868b;
+    font-size: 0.9rem;
+}
+body {
+    font-family: 'Inter', sans-serif;
+    background-color: var(--bg);
+    color: var(--text);
+    margin: 0;
+    line-height: 1.6;
+    /* Aumenta o tamanho base para 18px (o padrão é geralmente 16px) */
+    font-size: 22px; 
+}
+
